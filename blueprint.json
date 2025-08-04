@@ -1,0 +1,137 @@
+[
+  {
+    "id": "3d8c3390b1c0a2d1",
+    "name": "1 panel page with tree",
+    "template": {
+      "pageContentTemplate": "1 panel page with tree"
+    },
+    "layout": {
+      "layout": "1-panel-tree"
+    },
+    "actions": [
+      {
+        "actionJson": "{\"path\":\"#tabs\",\"action\":\"close\"}"
+      }
+    ],
+    "options": {
+      "closeTerminalSession": true,
+      "teacherOnly": false,
+      "paths": [
+        "1-panel-folder",
+        "1-panel"
+      ]
+    }
+  },
+  {
+    "id": "f527cdf0661a0096",
+    "name": "2 panels page with tree",
+    "template": {
+      "pageContentTemplate": "2 panels page with tree"
+    },
+    "layout": {
+      "layout": "2-panels-tree"
+    },
+    "actions": [
+      {
+        "actionJson": "{\"path\":\"#tabs\",\"action\":\"close\"}"
+      },
+      {
+        "actionJson": "{\"path\":\"file0.html\",\"panel\":0,\"action\":\"open\"}"
+      }
+    ],
+    "options": {
+      "closeTerminalSession": true,
+      "teacherOnly": false,
+      "paths": [
+        "2-panel-folder"
+      ]
+    }
+  },
+  {
+    "id": "ccc889f204c3de1d",
+    "name": "3 panels with tree",
+    "template": {
+      "pageContentTemplate": "3 panels with tree"
+    },
+    "layout": {
+      "layout": "3-cell-tree"
+    },
+    "actions": [
+      {
+        "actionJson": "{\"path\":\"#tabs\",\"action\":\"close\"}"
+      },
+      {
+        "actionJson": "{\"path\":\"#terminal: panel1\",\"panel\":1,\"action\":\"open\"}"
+      },
+      {
+        "actionJson": "{\"path\":\"file0.html\",\"panel\":0,\"action\":\"open\"}"
+      }
+    ],
+    "options": {
+      "closeTerminalSession": true,
+      "teacherOnly": false,
+      "paths": [
+        "3-panel-folder"
+      ]
+    }
+  },
+  {
+    "id": "1e9bc78eae57bb56",
+    "name": "3 columns with tree",
+    "template": {
+      "pageContentTemplate": "3 columns with tree"
+    },
+    "layout": {
+      "layout": "3-columns-tree"
+    },
+    "actions": [
+      {
+        "actionJson": "{\"path\":\"#tabs\",\"action\":\"close\"}"
+      },
+      {
+        "actionJson": "{\"path\":\"#terminal: panel0\",\"panel\":0,\"action\":\"open\"}"
+      },
+      {
+        "actionJson": "{\"path\":\"file1.html\",\"panel\":1,\"action\":\"open\"}"
+      }
+    ],
+    "options": {
+      "closeTerminalSession": true,
+      "teacherOnly": false,
+      "paths": [
+        "3-panel-folder"
+      ]
+    }
+  },
+  {
+    "id": "58fdf1b43818c202",
+    "name": "4 panels with tree",
+    "template": {
+      "pageContentTemplate": "4 panels with tree"
+    },
+    "layout": {
+      "layout": "4-cell-tree"
+    },
+    "actions": [
+      {
+        "actionJson": "{\"path\":\"#tabs\",\"action\":\"close\"}"
+      },
+      {
+        "actionJson": "{\"path\":\"#terminal: panel3\",\"panel\":3,\"action\":\"open\"}"
+      },
+      {
+        "actionJson": "{\"path\":\"file0.html\",\"panel\":0,\"action\":\"open\"}"
+      },
+      {
+        "actionJson": "{\"path\":\"#preview: file2.html\",\"panel\":2,\"action\":\"open\"}"
+      }
+    ],
+    "options": {
+      "closeTerminalSession": true,
+      "teacherOnly": false,
+      "paths": [
+        "4-panel-folder"
+      ]
+    }
+  }
+]
